@@ -110,6 +110,8 @@ add_library(${LIB_NAME} SHARED ${src_files})
 
 target_link_libraries(${LIB_NAME} PRIVATE godot-cpp common llama)
 
+target_include_directories(${LIB_NAME} PRIVATE llama.cpp/examples/llava)
+
 set(CMAKE_INSTALL_PREFIX ${CMAKE_CURRENT_SOURCE_DIR}/install)
 
 if (LLAMA_VULKAN OR LLAMA_METAL)

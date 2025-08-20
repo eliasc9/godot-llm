@@ -6,6 +6,8 @@
 #include <godot_cpp/variant/string.hpp>
 #include <godot_cpp/variant/utility_functions.hpp>
 #include <vector>
+#include <thread>
+#include <chrono>
 
 
 namespace godot {

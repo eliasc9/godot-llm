@@ -3,6 +3,8 @@
 #include "llava_runner.hpp"
 #include <godot_cpp/classes/marshalls.hpp>
 #include <godot_cpp/variant/utility_functions.hpp>
+#include <thread>
+#include <chrono>
 
 namespace godot {
 

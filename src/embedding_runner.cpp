@@ -3,6 +3,7 @@
 #include <functional>
 #include <string>
 #include <vector>
+#include <random>
 
 EmbeddingRunner::EmbeddingRunner(
     std::function<void(std::string)> glog

@@ -1,7 +1,7 @@
 #ifndef LLAMA_RUNNER_HPP
 #define LLAMA_RUNNER_HPP
 
-#include <common.h>
+#include "common.h"
 #include <functional>
 #include <string>
 
